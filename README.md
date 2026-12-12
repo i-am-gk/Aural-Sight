@@ -1,7 +1,7 @@
 # 👁️ Aural Sight | "Let You ears guide your eyes" |
 
 <p align="center">
-  <img src="assets/images/mapplogo4.png" alt="Aural Sight Logo" width="160" height="160" style="border-radius: 50%; object-fit: cover;" />
+  <img src="assets/images/mapplogo4.png" alt="Aural Sight Logo" width="140" height="140" style="border-radius: 50%; object-fit: cover;" />
 </p>
 
 <h3 align="center">
@@ -38,7 +38,7 @@ The vision behind Aural Sight is simple:
 
 > **Use Artificial Intelligence to help visually impaired individuals better understand and interact with their surroundings.**
 
-Instead of relying on multiple applications or external assistance, Aural Sight brings several accessibility technologies together into one voice-controlled assistant.
+Instead of relying on multiple applications or external assistance, Aural Sight brings several accessibility technologies together into one voice-controlled and touch-accessible assistant.
 
 ---
 
@@ -91,9 +91,9 @@ This allows users to interact with the application without relying entirely on t
 
 ## 🎙️ 4. Voice-Controlled Assistant
 
-The application is designed around hands-free interaction.
+The application is designed around flexible hands-free and touch-friendly interaction.
 
-Users can control important features using voice commands instead of navigating through conventional touch interfaces.
+Users can control all core modules and application screens—including Object Detection, OCR Mode, Gesture Mode, and Settings—either through **voice commands** or via **standard touch navigation**.
 
 ### Supported Commands
 
@@ -150,40 +150,33 @@ It can be used for storing application settings and other locally required infor
 
 ## 🧩 System Architecture
 
-The application combines multiple AI technologies into one accessibility platform.
+The application combines multiple AI technologies and dual interaction modes (Voice & Touch) into one unified accessibility platform.
 
 ```text
-                    ┌─────────────────────┐
-                    │     Aural Sight     │
-                    │    Mobile App       │
-                    └──────────┬──────────┘
-                               │
-              ┌────────────────┼────────────────┐
-              │                │                │
-              ▼                ▼                ▼
-        🎙️ Voice Input    📷 Camera Input   ✋ Gestures
-              │                │                │
-              ▼                ▼                ▼
-        Wake Word        Object Detection   MediaPipe
-        Detection        SSD MobileNet
-              │                │
-              │                ▼
-              │          Object Recognition
-              │
-              ▼
-        Voice Commands
-              │
-       ┌──────┼────────┐
-       │      │        │
-       ▼      ▼        ▼
-     OCR    Objects   Settings
-       │      │        │
-       └──────┼────────┘
-              ▼
-        🔊 Audio Feedback
-              │
-              ▼
-        👤 End User
+                         ┌─────────────────────┐
+                         │     Aural Sight     │
+                         │    Mobile App       │
+                         └──────────┬──────────┘
+                                    │
+            ┌───────────────────────┴───────────────────────┐
+            │     Dual Interaction: Voice & Touch Control   │
+            │       (Wake Word "Hey Luna" + Tap UI)         │
+            └───────────────────────┬───────────────────────┘
+                                    │
+        ┌───────────────────┬───────┴───────┬───────────────────┐
+        │                   │               │                   │
+        ▼                   ▼               ▼                   ▼
+  🎯 Object           📖 OCR          ✋ Gesture          🎙️ Voice &
+   Detection         Reading Mode      Recognition         App Screens
+ (SSD MobileNet)   (Google ML Kit)     (MediaPipe)      (Settings, Theme,
+        │                   │               │             Font & Navigation)
+        └───────────────────┴───────┬───────┴───────────────────┘
+                                    │
+                                    ▼
+                            🔊 Audio Feedback
+                                    │
+                                    ▼
+                              👤 End User
 ```
 
 ---
