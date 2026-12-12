@@ -1,7 +1,7 @@
 # 👁️ Aural Sight | "Let You ears guide your eyes" |
 
 <p align="center">
-  <img src="assets/images/mapplogo4.png" alt="Aural Sight Logo" width="500"/>
+  <img src="assets/images/mapplogo4.png" alt="Aural Sight Logo" width="160" height="160" style="border-radius: 50%; object-fit: cover;" />
 </p>
 
 <h3 align="center">
@@ -106,40 +106,53 @@ Open Settings
 Change Theme
 Font Bigger
 Font Smaller
+```
 
-🧠 5. Custom Wake Word
+---
+
+## 🧠 5. Custom Wake Word
 
 Aural Sight includes a custom-trained lightweight AI model for wake-word detection.
 
 The assistant continuously listens for:
 
-🗣️ "Hey Luna"
+🗣️ **"Hey Luna"**
 
 Once the wake word is detected, the application enters command mode and waits for the user's instruction.
 
 This provides a more natural assistant-like experience.
 
-🔒 6. Offline & Privacy-Focused
+---
+
+## 🔒 6. Offline & Privacy-Focused
 
 One of the major goals of Aural Sight is to minimize dependency on cloud services.
 
 Core functionality is designed to run locally on the device whenever possible.
 
-Benefits
-🔐 Improved privacy
-⚡ Faster response
-🌐 Reduced internet dependency
-📱 On-device AI processing
-♿ Better accessibility in different environments
-💾 7. Local Data Storage
+### Benefits
 
-Aural Sight uses Hive Database for lightweight local storage.
+- 🔐 Improved privacy
+- ⚡ Faster response
+- 🌐 Reduced internet dependency
+- 📱 On-device AI processing
+- ♿ Better accessibility in different environments
+
+---
+
+## 💾 7. Local Data Storage
+
+Aural Sight uses **Hive Database** for lightweight local storage.
 
 It can be used for storing application settings and other locally required information.
 
-🧩 System Architecture
+---
+
+## 🧩 System Architecture
 
 The application combines multiple AI technologies into one accessibility platform.
+
+```text
                     ┌─────────────────────┐
                     │     Aural Sight     │
                     │    Mobile App       │
@@ -171,21 +184,31 @@ The application combines multiple AI technologies into one accessibility platfor
               │
               ▼
         👤 End User
+```
 
-🛠️ Technologies Used
-Technology	Purpose
-Flutter	Mobile application development
-Dart	Application programming
-TensorFlow Lite	On-device AI inference
-SSD MobileNet	Real-time object detection
-COCO Dataset	Object detection training/detection classes
-Google ML Kit	OCR / text recognition
-MediaPipe	Hand gesture recognition
-Hive	Local database/storage
-Python	AI model development
-Google Colab	Model training and experimentation
-Custom CNN Models	Wake-word/audio classification
-📁 Project Structure
+---
+
+## 🛠️ Technologies Used
+
+| Technology | Purpose |
+| :--- | :--- |
+| **Flutter** | Mobile application development |
+| **Dart** | Application programming |
+| **TensorFlow Lite** | On-device AI inference |
+| **SSD MobileNet** | Real-time object detection |
+| **COCO Dataset** | Object detection training/detection classes |
+| **Google ML Kit** | OCR / text recognition |
+| **MediaPipe** | Hand gesture recognition |
+| **Hive** | Local database/storage |
+| **Python** | AI model development |
+| **Google Colab** | Model training and experimentation |
+| **Custom CNN Models** | Wake-word/audio classification |
+
+---
+
+## 📁 Project Structure
+
+```text
 aural_sight/
 │
 ├── android/
@@ -217,72 +240,103 @@ aural_sight/
 │
 ├── pubspec.yaml
 └── README.md
-🚀 Getting Started
-Prerequisites
+```
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
 
 Before running Aural Sight, make sure you have:
 
-Flutter SDK
-Dart SDK
-Android Studio
-Android SDK
-A physical Android device or emulator
-Required Flutter dependencies
-📥 Installation
-1. Clone the Repository
-git clone https://github.com/your-username/aural_sight.git
-2. Open the Project
+- Flutter SDK
+- Dart SDK
+- Android Studio
+- Android SDK
+- A physical Android device or emulator
+- Required Flutter dependencies
+
+---
+
+## 📥 Installation
+
+### 1. Clone the Repository
+
+```bash
+git clone [https://github.com/your-username/aural_sight.git](https://github.com/your-username/aural_sight.git)
+```
+
+### 2. Open the Project
+
+```bash
 cd aural_sight
-3. Install Dependencies
+```
+
+### 3. Install Dependencies
+
+```bash
 flutter pub get
-4. Connect a Device
+```
+
+### 4. Connect a Device
 
 Connect an Android device or start an emulator.
 
 Check available devices:
 
+```bash
 flutter devices
-5. Run the Application
+```
+
+### 5. Run the Application
+
+```bash
 flutter run
-🧪 AI & Machine Learning Components
+```
+
+---
+
+## 🧪 AI & Machine Learning Components
 
 Aural Sight integrates several machine learning components:
 
-Computer Vision
-
+### Computer Vision
 SSD MobileNet provides lightweight real-time object detection suitable for mobile devices.
 
-Optical Character Recognition
-
+### Optical Character Recognition
 Google ML Kit processes camera input and extracts readable text.
 
-Gesture Recognition
-
+### Gesture Recognition
 MediaPipe detects and tracks hand landmarks to recognize user gestures.
 
-Wake Word Detection
-
+### Wake Word Detection
 A custom lightweight audio classification model is used to detect the wake phrase:
 
-"Hey Luna"
+**"Hey Luna"**
 
 The goal is to provide fast and efficient local wake-word detection.
 
-♿ Accessibility Focus
+---
+
+## ♿ Accessibility Focus
 
 Aural Sight is designed with accessibility as a primary consideration.
 
 The application focuses on:
 
-🎙️ Voice-first interaction
-🔊 Audio feedback
-👁️ Reduced dependency on visual interfaces
-✋ Touch-free interaction
-🔠 Adjustable font sizes
-🎨 Theme customization
-📱 Simple navigation
-🔒 Privacy-focused local processing
-🔐 Privacy
+- 🎙️ Voice-first interaction
+- 🔊 Audio feedback
+- 👁️ Reduced dependency on visual interfaces
+- ✋ Touch-free interaction
+- 🔠 Adjustable font sizes
+- 🎨 Theme customization
+- 📱 Simple navigation
+- 🔒 Privacy-focused local processing
+
+---
+
+## 🔐 Privacy
 
 Aural Sight follows an offline-first philosophy for its core AI features.
 
@@ -290,49 +344,72 @@ Whenever possible, processing is performed directly on the user's device rather 
 
 This approach helps improve:
 
-User privacy
-Response time
-Reliability
-Accessibility without constant connectivity
-🎓 Final Year Project
+- User privacy
+- Response time
+- Reliability
+- Accessibility without constant connectivity
 
-Project Title:
+---
 
-Aural Sight – An AI-Powered Assistive Mobile Application for Visually Impaired Users
+## 🎓 Final Year Project
+
+**Project Title:**
+
+**Aural Sight – An AI-Powered Assistive Mobile Application for Visually Impaired Users**
 
 This project demonstrates the integration of:
 
-Artificial Intelligence + Computer Vision + Speech Recognition + OCR + Gesture Recognition + Mobile Application Development
+**Artificial Intelligence + Computer Vision + Speech Recognition + OCR + Gesture Recognition + Mobile Application Development**
 
 into a unified accessibility solution.
 
-👨‍💻 Development Team
-Made By
+---
 
-Ghani Abdul Reman Khan
-Sardar Hasnain Hamid
-Mahnoor Kalsoom
+## 👨‍💻 Development Team & Contributions
 
-Supervisor
+### Made By
 
-Dr. Rabnawaz Jadoon
+#### 🔹 Ghani Abdul Rehman Khan
+* **Object Detection Module:** Engineered and integrated the real-time object detection module using TensorFlow Lite and SSD MobileNet.
+* **Dataset Collection & Curation:** Collected, organized, and annotated domain-specific datasets for model training and validation.
+* **Model Training & Optimization:** Trained and fine-tuned deep learning models for reliable on-device inference.
+* **Core Pipeline Implementation:** Architected and implemented the end-to-end execution pipeline connecting camera streams, inference engines, and audio feedback.
 
-💡 Future Enhancements
+#### 🔹 Mahnoor Kalsoom
+* **Optical Character Recognition (OCR) Module:** Developed and integrated the text recognition system using Google ML Kit OCR for real-time printed text-to-speech conversion.
+* **Dataset Collection & Preparation:** Gathered and structured datasets to support multi-modal feature development and evaluation.
+* **Data Preprocessing Pipeline:** Built the input preprocessing pipeline, handling image normalization, resizing, and frame formatting prior to model inference.
+
+#### 🔹 Sardar Hasnain Hamid
+* **Gesture Recognition Module:** Designed and implemented the touch-free hand gesture recognition module powered by MediaPipe.
+* **Dataset Collection:** Collected and prepared hand-landmark and gesture sample data for interaction mapping.
+* **Post-Processing Pipeline:** Engineered the output post-processing pipeline to filter predictions, map confidence thresholds, and trigger responsive voice/UI actions.
+
+### Supervisor
+
+**Dr. Rabnawaz Jadoon**
+
+---
+
+## 💡 Future Enhancements
 
 Potential future improvements include:
 
-🧭 AI-powered navigation assistance
-🚦 Traffic signal and road-sign recognition
-💰 Currency recognition
-👤 Face recognition with privacy controls
-🧍 Person identification
-📍 GPS-based navigation
-🆘 Emergency assistance
-📞 Voice-based emergency calling
-🧠 More advanced contextual AI assistance
-🌐 Multilingual voice support
-📱 Improved wearable-device integration
-❤️ Our Goal
+- 🧭 AI-powered navigation assistance
+- 🚦 Traffic signal and road-sign recognition
+- 💰 Currency recognition
+- 👤 Face recognition with privacy controls
+- 🧍 Person identification
+- 📍 GPS-based navigation
+- 🆘 Emergency assistance
+- 📞 Voice-based emergency calling
+- 🧠 More advanced contextual AI assistance
+- 🌐 Multilingual voice support
+- 📱 Improved wearable-device integration
+
+---
+
+## ❤️ Our Goal
 
 Aural Sight is more than a software project.
 
